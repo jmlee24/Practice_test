@@ -1,0 +1,21 @@
+# Ralph 작업 상태 (개인 작업용)
+.omc/
+progress.txt
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*~
+.vscode/
+.idea/
+
+# 사용자가 비공개 원할 때 풀 (기본은 추적)
+# submissions/
+
+# 빌드/캐시
+node_modules/
+__pycache__/
+*.pyc
+.cache/

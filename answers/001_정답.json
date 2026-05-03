@@ -1,0 +1,296 @@
+{
+  "quizId": "001",
+  "mode": "종합",
+  "topicFocus": null,
+  "totalCount": 20,
+  "fullScore": 100,
+  "createdAt": "2026-05-03",
+  "recommendedMinutes": 90,
+  "questions": [
+    {
+      "id": 1,
+      "type": "단답형",
+      "topic": "SQL-DB",
+      "subTopic": "정규화",
+      "fullScore": 5,
+      "answer": "정규화",
+      "acceptableAnswers": ["정규화", "Normalization", "normalization", "정규화과정", "정규화(Normalization)"],
+      "explanation": "데이터베이스의 중복 제거와 이상 현상 방지를 위해 무손실 분해하는 과정."
+    },
+    {
+      "id": 2,
+      "type": "단답형",
+      "topic": "애플리케이션설계",
+      "subTopic": "SOLID",
+      "fullScore": 5,
+      "answer": "LSP",
+      "acceptableAnswers": ["LSP", "리스코프 치환 원칙", "Liskov Substitution", "Liskov", "리스코프"],
+      "explanation": "LSP(Liskov Substitution Principle)은 자식 클래스가 부모 클래스를 대체할 수 있어야 한다는 원칙."
+    },
+    {
+      "id": 3,
+      "type": "단답형",
+      "topic": "애플리케이션설계",
+      "subTopic": "디자인패턴",
+      "fullScore": 5,
+      "answer": "Adapter",
+      "acceptableAnswers": ["Adapter", "어댑터", "Adapter 패턴", "어댑터 패턴"],
+      "explanation": "Adapter는 호환되지 않는 인터페이스를 함께 사용하도록 변환하는 구조 패턴."
+    },
+    {
+      "id": 4,
+      "type": "단답형",
+      "topic": "OS-네트워크-보안",
+      "subTopic": "OSI",
+      "fullScore": 5,
+      "answer": "네트워크 계층",
+      "acceptableAnswers": ["네트워크 계층", "Network Layer", "네트워크", "Network", "3계층", "L3"],
+      "explanation": "OSI 3계층(네트워크). 데이터 단위는 패킷, IP 주소 사용, 라우팅 수행."
+    },
+    {
+      "id": 5,
+      "type": "단답형",
+      "topic": "OS-네트워크-보안",
+      "subTopic": "페이지 교체",
+      "fullScore": 5,
+      "answer": "LRU",
+      "acceptableAnswers": ["LRU", "Least Recently Used"],
+      "explanation": "LRU는 가장 오래 사용 안 한 페이지 교체. 시간 지역성 활용."
+    },
+    {
+      "id": 6,
+      "type": "단답형",
+      "topic": "OS-네트워크-보안",
+      "subTopic": "보안위협",
+      "fullScore": 5,
+      "answer": "SQL Injection",
+      "acceptableAnswers": ["SQL Injection", "SQL 인젝션", "SQL인젝션", "SQLi", "SQL 삽입"],
+      "explanation": "SQL Injection은 입력값을 통한 SQL 구문 조작 공격. 매개변수화 쿼리로 방어."
+    },
+    {
+      "id": 7,
+      "type": "단답형",
+      "topic": "OS-네트워크-보안",
+      "subTopic": "클라우드",
+      "fullScore": 5,
+      "answer": "IaaS",
+      "acceptableAnswers": ["IaaS", "Infrastructure as a Service", "I.a.a.S"],
+      "explanation": "IaaS는 인프라(VM/스토리지/네트워크)만 제공. OS/미들웨어/앱은 사용자 책임."
+    },
+    {
+      "id": 8,
+      "type": "단답형",
+      "topic": "SQL-DB",
+      "subTopic": "SQL 분류",
+      "fullScore": 5,
+      "answer": "DCL, TCL",
+      "acceptableAnswers": [
+        "DCL, TCL",
+        "DCL,TCL",
+        "(ㄱ) DCL (ㄴ) TCL",
+        "DCL TCL",
+        "ㄱ: DCL, ㄴ: TCL"
+      ],
+      "keywords": [
+        {"term": "DCL", "weight": 1, "synonyms": ["Data Control Language"]},
+        {"term": "TCL", "weight": 1, "synonyms": ["Transaction Control Language"]}
+      ],
+      "scoringCriteria": {"fullScore": 5, "minLogicScore": 0.5, "structureRequired": []},
+      "explanation": "GRANT/REVOKE = DCL(데이터 제어 언어), COMMIT/ROLLBACK = TCL(트랜잭션 제어 언어)."
+    },
+    {
+      "id": 9,
+      "type": "단답형",
+      "topic": "SQL-DB",
+      "subTopic": "정규화 단계",
+      "fullScore": 5,
+      "answer": "BCNF",
+      "acceptableAnswers": ["BCNF", "Boyce-Codd Normal Form", "보이스코드 정규형", "보이스-코드"],
+      "explanation": "BCNF는 모든 결정자가 후보키인 정규형. 3NF보다 엄격(Strong 3NF)."
+    },
+    {
+      "id": 10,
+      "type": "단답형",
+      "topic": "OS-네트워크-보안",
+      "subTopic": "신기술",
+      "fullScore": 5,
+      "answer": "제로트러스트",
+      "acceptableAnswers": ["제로트러스트", "Zero Trust", "ZT", "제로 트러스트", "zero-trust"],
+      "explanation": "Zero Trust는 'Never trust, always verify' 원칙의 보안 모델."
+    },
+    {
+      "id": 11,
+      "type": "약술형",
+      "topic": "SQL-DB",
+      "subTopic": "ACID",
+      "fullScore": 6,
+      "answer": "원자성(Atomicity)은 트랜잭션의 모든 연산이 모두 반영되거나 모두 취소되어야 한다. 일관성(Consistency)은 트랜잭션 실행 후에도 데이터베이스가 일관된 상태를 유지해야 한다. 격리성(Isolation)은 동시 실행되는 트랜잭션 간 간섭이 없어야 한다. 지속성(Durability)은 완료된 트랜잭션의 결과는 시스템 장애가 발생해도 영구히 보존되어야 한다.",
+      "keywords": [
+        {"term": "원자성", "weight": 1, "synonyms": ["Atomicity", "All or Nothing", "모두 반영 모두 취소"]},
+        {"term": "일관성", "weight": 1, "synonyms": ["Consistency", "일관 상태", "일관된 상태"]},
+        {"term": "격리성", "weight": 1, "synonyms": ["Isolation", "독립성", "고립성", "간섭 없음"]},
+        {"term": "지속성", "weight": 1, "synonyms": ["Durability", "영구 보존", "영구 반영"]},
+        {"term": "트랜잭션", "weight": 1, "synonyms": ["Transaction"]},
+        {"term": "장애", "weight": 1, "synonyms": ["고장", "시스템 고장", "장애 시"]}
+      ],
+      "scoringCriteria": {"fullScore": 6, "minLogicScore": 0.5, "structureRequired": ["원자성", "일관성", "격리성", "지속성"]},
+      "explanation": "ACID는 트랜잭션 4대 속성. 4글자 모두 정확히 외우는 것이 핵심."
+    },
+    {
+      "id": 12,
+      "type": "약술형",
+      "topic": "OS-네트워크-보안",
+      "subTopic": "암호화",
+      "fullScore": 6,
+      "answer": "비대칭키 암호화는 공개키와 개인키 한 쌍을 사용하여 암복호화한다. 공개키로 암호화한 데이터는 짝이 되는 개인키로만 복호화 가능하다. 대표 알고리즘으로 RSA, ECC, ElGamal이 있다. 장점은 안전한 키 분배와 전자서명이 가능하다는 점이다. 단점은 대칭키 대비 속도가 느려 대용량 데이터 처리에 부적합하다는 점이다.",
+      "keywords": [
+        {"term": "공개키", "weight": 1, "synonyms": ["public key", "Public Key"]},
+        {"term": "개인키", "weight": 1, "synonyms": ["private key", "Private Key", "비밀키"]},
+        {"term": "RSA", "weight": 1, "synonyms": ["ECC", "ElGamal", "타원곡선"]},
+        {"term": "키 분배", "weight": 1, "synonyms": ["키 교환", "키 분배 안전", "안전한 분배"]},
+        {"term": "전자서명", "weight": 1, "synonyms": ["디지털 서명", "서명", "부인방지"]},
+        {"term": "느림", "weight": 1, "synonyms": ["느린 속도", "속도 저하", "성능 부담", "대용량 부적합"]}
+      ],
+      "scoringCriteria": {"fullScore": 6, "minLogicScore": 0.6, "structureRequired": ["원리", "장점", "단점"]},
+      "explanation": "RSA는 대표적 비대칭키. 장점·단점 모두 외울 것."
+    },
+    {
+      "id": 13,
+      "type": "약술형",
+      "topic": "테스트",
+      "subTopic": "테스트 기법",
+      "fullScore": 6,
+      "answer": "화이트박스 테스트는 프로그램의 내부 구조와 로직을 알고 작성하는 테스트로, 기초 경로 검사, 조건 검사, 루프 검사 등이 있다. 블랙박스 테스트는 내부 구조를 모르고 입출력 명세만으로 작성하는 테스트로, 동치 분할, 경계값 분석, 원인-효과 그래프, 오류 추정 등이 있다. 화이트박스는 코드 커버리지에 초점을, 블랙박스는 기능 충족 여부에 초점을 둔다.",
+      "keywords": [
+        {"term": "화이트박스", "weight": 1, "synonyms": ["White-box", "구조 기반"]},
+        {"term": "내부 구조", "weight": 1, "synonyms": ["내부 로직", "코드 구조"]},
+        {"term": "기초 경로", "weight": 1, "synonyms": ["조건 검사", "루프 검사", "기본 경로"]},
+        {"term": "블랙박스", "weight": 1, "synonyms": ["Black-box", "명세 기반"]},
+        {"term": "입출력 명세", "weight": 1, "synonyms": ["입출력", "명세"]},
+        {"term": "동치 분할", "weight": 1, "synonyms": ["경계값", "원인-효과", "오류 추정"]}
+      ],
+      "scoringCriteria": {"fullScore": 6, "minLogicScore": 0.5, "structureRequired": ["화이트박스 정의", "블랙박스 정의"]},
+      "explanation": "두 테스트의 정의 + 대표 기법 1개 이상씩 명시."
+    },
+    {
+      "id": 14,
+      "type": "약술형",
+      "topic": "애플리케이션설계",
+      "subTopic": "디자인 패턴",
+      "fullScore": 6,
+      "answer": "GoF 디자인 패턴은 생성 패턴, 구조 패턴, 행위 패턴으로 분류된다. 생성 패턴은 객체 생성을 추상화한다(예: Singleton). 구조 패턴은 클래스나 객체를 합성하여 더 큰 구조를 만든다(예: Adapter). 행위 패턴은 객체 간의 책임 분배와 통신을 다룬다(예: Observer).",
+      "keywords": [
+        {"term": "생성", "weight": 1, "synonyms": ["Creational"]},
+        {"term": "구조", "weight": 1, "synonyms": ["Structural"]},
+        {"term": "행위", "weight": 1, "synonyms": ["Behavioral"]},
+        {"term": "Singleton", "weight": 1, "synonyms": ["Factory Method", "Abstract Factory", "Builder", "Prototype", "팩토리"]},
+        {"term": "Adapter", "weight": 1, "synonyms": ["Decorator", "Composite", "Facade", "Bridge", "Proxy", "Flyweight", "어댑터"]},
+        {"term": "Observer", "weight": 1, "synonyms": ["Strategy", "State", "Command", "Iterator", "옵저버", "전략"]}
+      ],
+      "scoringCriteria": {"fullScore": 6, "minLogicScore": 0.5, "structureRequired": ["생성", "구조", "행위"]},
+      "explanation": "3개 분류 명시 + 각 분류 대표 패턴 1개 이상."
+    },
+    {
+      "id": 15,
+      "type": "약술형",
+      "topic": "애플리케이션설계",
+      "subTopic": "결합도-응집도",
+      "fullScore": 6,
+      "answer": "결합도(Coupling)는 모듈 간의 상호 의존도를 의미하며, 응집도(Cohesion)는 모듈 내부 요소들 간의 관련성을 의미한다. 좋은 설계는 결합도는 낮게, 응집도는 높게 유지하는 것이다. 결합도는 자료 결합도가 가장 약하고(좋음) 내용 결합도가 가장 강하다(나쁨). 응집도는 기능 응집도가 가장 강하고(좋음) 우연 응집도가 가장 약하다(나쁨).",
+      "keywords": [
+        {"term": "결합도", "weight": 1, "synonyms": ["Coupling"]},
+        {"term": "응집도", "weight": 1, "synonyms": ["Cohesion"]},
+        {"term": "모듈 간", "weight": 1, "synonyms": ["모듈간", "Inter-module"]},
+        {"term": "모듈 내", "weight": 1, "synonyms": ["모듈내", "Intra-module"]},
+        {"term": "결합도 낮게", "weight": 1, "synonyms": ["낮은 결합도", "Low Coupling"]},
+        {"term": "응집도 높게", "weight": 1, "synonyms": ["높은 응집도", "High Cohesion"]}
+      ],
+      "scoringCriteria": {"fullScore": 6, "minLogicScore": 0.5, "structureRequired": ["결합도 정의", "응집도 정의", "좋은 설계"]},
+      "explanation": "정의 + 차이 + 좋은 설계 원칙(낮은 결합 / 높은 응집)."
+    },
+    {
+      "id": 16,
+      "type": "코드",
+      "topic": "프로그래밍언어",
+      "subTopic": "C-반복문",
+      "language": "C",
+      "fullScore": 4,
+      "answer": "#include <stdio.h>\nint main() {\n    int sum = 0;\n    for (int i = 2; i <= 100; i += 2) {\n        sum += i;\n    }\n    printf(\"%d\", sum);\n    return 0;\n}",
+      "expectedOutput": "2550",
+      "keyLogic": [
+        {"pattern": "for|while", "weight": 1, "desc": "반복문 사용"},
+        {"pattern": "i\\s*%\\s*2\\s*==\\s*0|i\\s*\\+=\\s*2|i\\s*=\\s*i\\s*\\+\\s*2", "weight": 1, "desc": "짝수 판별/증분"},
+        {"pattern": "sum\\s*\\+=|sum\\s*=\\s*sum\\s*\\+", "weight": 1, "desc": "누적합 변수 sum"},
+        {"pattern": "printf|cout", "weight": 1, "desc": "출력문"}
+      ],
+      "scoringCriteria": {"fullScore": 4, "outputMatchBonus": 4, "syntaxErrorPenalty": -1},
+      "explanation": "for문에서 i를 2부터 100까지 +2씩, sum += i. 결과 2550."
+    },
+    {
+      "id": 17,
+      "type": "코드",
+      "topic": "프로그래밍언어",
+      "subTopic": "Java-오버라이딩",
+      "language": "Java",
+      "fullScore": 4,
+      "answer": "class Animal {\n    void sound() { System.out.println(\"동물 소리\"); }\n}\nclass Dog extends Animal {\n    @Override\n    void sound() { System.out.println(\"멍멍\"); }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Animal a = new Dog();\n        a.sound();\n    }\n}",
+      "expectedOutput": "멍멍",
+      "keyLogic": [
+        {"pattern": "class\\s+Animal", "weight": 1, "desc": "Animal 클래스 정의"},
+        {"pattern": "class\\s+Dog\\s+extends\\s+Animal", "weight": 1, "desc": "Dog가 Animal 상속"},
+        {"pattern": "void\\s+sound\\s*\\(\\s*\\)", "weight": 1, "desc": "sound 메서드 오버라이딩"},
+        {"pattern": "Animal\\s+\\w+\\s*=\\s*new\\s+Dog\\s*\\(\\s*\\)", "weight": 1, "desc": "업캐스팅"}
+      ],
+      "scoringCriteria": {"fullScore": 4, "outputMatchBonus": 4, "syntaxErrorPenalty": -1},
+      "explanation": "동적 다형성. Animal 참조 변수에 Dog 객체 → sound() 호출 시 Dog의 메서드 실행."
+    },
+    {
+      "id": 18,
+      "type": "코드",
+      "topic": "프로그래밍언어",
+      "subTopic": "Python-슬라이싱",
+      "language": "Python",
+      "fullScore": 4,
+      "answer": "[20, 40]",
+      "expectedOutput": "[20, 40]",
+      "keyLogic": [
+        {"pattern": "\\[\\s*20\\s*,\\s*40\\s*\\]", "weight": 4, "desc": "정확한 출력값"}
+      ],
+      "scoringCriteria": {"fullScore": 4, "outputMatchBonus": 4, "syntaxErrorPenalty": 0},
+      "explanation": "lst[1:5:2] → 인덱스 1,3 → 20, 40 추출."
+    },
+    {
+      "id": 19,
+      "type": "코드",
+      "topic": "SQL-DB",
+      "subTopic": "GROUP BY HAVING",
+      "language": "SQL",
+      "fullScore": 4,
+      "answer": "SELECT 학과, COUNT(*) AS 학생수\nFROM 학생\nGROUP BY 학과\nHAVING COUNT(*) >= 3\nORDER BY COUNT(*) DESC;",
+      "keyLogic": [
+        {"pattern": "SELECT\\s+학과", "weight": 1, "desc": "학과 SELECT"},
+        {"pattern": "COUNT\\s*\\(\\s*\\*\\s*\\)", "weight": 1, "desc": "COUNT(*) 사용"},
+        {"pattern": "GROUP\\s+BY\\s+학과", "weight": 1, "desc": "학과별 그룹화"},
+        {"pattern": "HAVING\\s+COUNT\\s*\\(\\s*\\*\\s*\\)\\s*>=\\s*3|HAVING\\s+COUNT\\s*\\(\\s*\\*\\s*\\)\\s*>\\s*2", "weight": 0.5, "desc": "HAVING 3명 이상 필터"},
+        {"pattern": "ORDER\\s+BY.*DESC", "weight": 0.5, "desc": "내림차순 정렬"}
+      ],
+      "scoringCriteria": {"fullScore": 4, "outputMatchBonus": 0, "syntaxErrorPenalty": -0.5},
+      "explanation": "GROUP BY + HAVING + ORDER BY DESC 조합."
+    },
+    {
+      "id": 20,
+      "type": "코드",
+      "topic": "프로그래밍언어",
+      "subTopic": "C-포인터",
+      "language": "C",
+      "fullScore": 4,
+      "answer": "12",
+      "expectedOutput": "12",
+      "keyLogic": [
+        {"pattern": "^\\s*12\\s*$", "weight": 4, "desc": "정답 12"}
+      ],
+      "scoringCriteria": {"fullScore": 4, "outputMatchBonus": 4, "syntaxErrorPenalty": 0},
+      "explanation": "p = arr+2 → arr[2]=6. *(p-1) = arr[1] = 4. *(p+1) = arr[3] = 8. 합 = 12."
+    }
+  ]
+}
